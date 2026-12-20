@@ -1,1 +1,11 @@
 
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MR ALVIN TECH VPN</string>
+    <string name="app_version">1.0</string>
+    <string name="connect">START</string>
+    <string name="disconnect">STOP</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connected">Connected</string>
+</resources>
